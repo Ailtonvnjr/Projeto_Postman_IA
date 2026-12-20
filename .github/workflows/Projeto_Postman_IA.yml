@@ -19,7 +19,7 @@ jobs:
         uses: postmanlabs/postman-cli-action@v1
         with:
           command: >-
-            collection run postman/collections/Autenticação
+            collection run "postman/collections/Autenticação"
             --env-var projetoQAAutomationEmail=${{ secrets.POSTMAN_EMAIL }}
             --env-var projetoQAAutomationPassword=${{ secrets.POSTMAN_PASSWORD }}
 
