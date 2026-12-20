@@ -18,7 +18,7 @@ jobs:
         uses: postmanlabs/postman-cli-action@v1
         with:
           command: >
-            collection run postman/collections/projeto-postman-advanced
-            --environment postman/environments/projeto-postman-advanced-env.environment.yaml
+            collection run postman/collections/projeto_postman_IA-advanced
+            --environment postman/environments/projeto_postman_IA-advanced-env.environment.yaml
             --env-var projetoQAAutomationEmail=${{ secrets.PIPE_POSTMAN }}
             --env-var projetoQAAutomationPassword=${{ secrets.PASSWORD }}
