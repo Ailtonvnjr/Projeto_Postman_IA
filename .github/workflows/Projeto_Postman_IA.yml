@@ -20,6 +20,5 @@ jobs:
         with:
           command: >-
             collection run "postman/collections/Autenticação"
-            --env-var projetoQAAutomationEmail=${{ secrets.PIPE_POSTMAN }}
-            --env-var projetoQAAutomationPassword=${{ secrets.PASSWORD }}
+          
 
